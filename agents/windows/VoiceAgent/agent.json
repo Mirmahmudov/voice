@@ -1,0 +1,7 @@
+{
+  "serverBaseUrl": "http://127.0.0.1:8000",
+  "deviceToken": "ujXrC0tIhf8cdwMXHVdS3oN6rhjaArsKwl_PwMIbBzI",
+  "cacheDir": "./cache",
+  "heartbeatSeconds": 30,
+  "sampleRate": 16000
+}

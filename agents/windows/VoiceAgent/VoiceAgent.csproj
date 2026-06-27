@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>VoiceAgent</RootNamespace>
+    <AssemblyName>VoiceAgent</AssemblyName>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- System tray (NotifyIcon) uchun -->
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- WASAPI/WaveIn mikrofon yozish -->
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <!-- Opus encode (pure C#, native bog'liqliksiz) + Ogg konteyner -->
+    <PackageReference Include="Concentus" Version="2.2.2" />
+    <PackageReference Include="Concentus.Oggfile" Version="1.0.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="agent.example.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

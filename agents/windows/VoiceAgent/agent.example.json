@@ -1,0 +1,7 @@
+{
+  "serverBaseUrl": "http://127.0.0.1:8000",
+  "deviceToken": "PANELDAN_OLINGAN_TOKEN",
+  "cacheDir": "./cache",
+  "heartbeatSeconds": 120,
+  "sampleRate": 16000
+}
